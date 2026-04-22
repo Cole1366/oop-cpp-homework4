@@ -53,22 +53,22 @@ int main() {
     p1.init("MPHATSO", 2026312345, 20);
     p2.init("COLE", 2019354321, 25);
 
-    // BEFORE SWAP - each on new line
+    
     cout << "Before Swap:" << endl;
     p1.printStudentInfo();
-    cout << endl;      // Endline after first student
+    cout << endl;      
     p2.printStudentInfo();
-    cout << endl;      // Endline after second student
-    cout << endl;      // Extra blank line for clarity
+    cout << endl;      
+    cout << endl;      
 
     personSwap(p1, p2);
 
-    // AFTER SWAP - each on new line
+    
     cout << "After Swap:" << endl;
     p1.printStudentInfo();
-    cout << endl;      // Endline after first student
+    cout << endl;      
     p2.printStudentInfo();
-    cout << endl;      // Endline after second student
+    cout << endl;    
 
     return 0;
 }
